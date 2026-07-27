@@ -26,7 +26,7 @@ Proje yalnızca **HTML5** ve **CSS3** kullanılarak geliştirilmiştir. Amacı, 
 - CSS3
 
 
-## 🎯 Bu Projede Kazandıklarım
+## Bu Projede Kazandıklarım
 
 Bu proje sayesinde;
 
@@ -58,3 +58,8 @@ Projeyi görüntülemek için `index.html` dosyasını tarayıcınızda açmanı
 **Rümeysa Yakut**
 
 Bilgisayar Mühendisliği öğrencisi olarak web geliştirme, backend teknolojileri ve yazılım geliştirme alanlarında kendimi geliştirmeye devam ediyorum.
+
+<br><br><br>
+
+<img width="1887" height="858" alt="image" src="https://github.com/user-attachments/assets/040844d5-2788-4f06-8095-dccbba4bed5d" />
+
